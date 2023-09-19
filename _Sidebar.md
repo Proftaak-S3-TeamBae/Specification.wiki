@@ -2,7 +2,7 @@
 Home
 
 ## [Frontend: Webclient](https://github.com/Proftaak-S3-TeamBae/Specification/wiki/Frontend:-Webclient)
-Analysis
+[Analysis](https://github.com/Proftaak-S3-TeamBae/Specification/wiki/Frontend:-Webclient#analyze)
 
 Design
 
