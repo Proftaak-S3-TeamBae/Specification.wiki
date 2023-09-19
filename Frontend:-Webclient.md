@@ -1,3 +1,3 @@
-## Analyze
+## Analysis
 
 ## Design
