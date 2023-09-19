@@ -1,7 +1,5 @@
 ## Analysis
 
-## Design
-
 ### Functional requirements
 ```
 FR-01: The application has a system for authentication and user authorization 
@@ -28,3 +26,6 @@ FR-06 The user can accept systems to be sent to the company's registry
 	K-06.1: The user can select multiple or all systems 
 
 ```
+
+## Design
+
