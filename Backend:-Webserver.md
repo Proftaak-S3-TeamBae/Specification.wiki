@@ -1,6 +1,8 @@
 ## Analysis
 
 ## Design
+
+### Functional requirements
 ```
 FR-01: The application has a system for authentication and user authorization 
 	B-01.1: The user can only login with their credentials 
