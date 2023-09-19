@@ -1,1 +1,1 @@
-The webserver for Project Bae
+The specification for the webserver
