@@ -9,7 +9,6 @@ Home
 * [Analysis](https://github.com/Proftaak-S3-TeamBae/Specification/wiki/Backend:-Webserver#analysis)
 * [Design](https://github.com/Proftaak-S3-TeamBae/Specification/wiki/Backend:-Webserver#design)
 
-## Database: MongoDB
-Context
-
-Design
+## [Database: MongoDB](https://github.com/Proftaak-S3-TeamBae/Specification/wiki/Database:-MongoDB)
+* [Analysis](https://github.com/Proftaak-S3-TeamBae/Specification/wiki/Database:-MongoDB#analysis)
+* [Design](https://github.com/Proftaak-S3-TeamBae/Specification/wiki/Database:-MongoDB#design)
