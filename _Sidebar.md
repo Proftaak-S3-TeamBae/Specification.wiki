@@ -1,6 +1,6 @@
-# Overview
+# Analyse
 * [Use cases](https://github.com/Proftaak-S3-TeamBae/Specification/wiki/Use-cases)
-* [Analysis](https://github.com/Proftaak-S3-TeamBae/Specification/wiki/Analysis)
+* [Functional](https://github.com/Proftaak-S3-TeamBae/Specification/wiki/Analysis)
 # Design
 * [Database](https://github.com/Proftaak-S3-TeamBae/Specification/wiki/Design:-Database)
 * [Webclient](https://github.com/Proftaak-S3-TeamBae/Specification/wiki/Design:-Webclient)
